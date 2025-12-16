@@ -1,0 +1,8 @@
+# Student Portal - Requirements
+# Tkinter is included with Python standard library, no external dependencies required
+
+# Python 3.6 or higher is recommended
+# No additional packages needed - uses only standard library modules:
+# - tkinter (GUI framework)
+# - tkinter.ttk (themed widgets)
+
